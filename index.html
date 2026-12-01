@@ -161,7 +161,9 @@
 						natural language processing for low-resource languages, especially Romanian. I build datasets
 						and annotation tools, work on aspect-based sentiment analysis, and distill what large language
 						models know into small models that work well for Romanian. Alongside that, I've worked on humor
-						retrieval and multimodal learning.</p>
+						retrieval and multimodal learning. I'm also on the research team of
+						<a href="https://rofr-defence.upb.ro/" target="_blank" rel="noopener">DEFENCE</a>, a
+						Romania–France project on detecting harmful content on social media.</p>
 					<p>Professionally, I'm a Data Scientist at Endava, applying machine learning and NLP to data-driven
 						problems, from fraud and risk models on card-payment data to LLM solutions and AI agents on
 						Google Cloud, after four and a half years there as a software engineer building fintech services. Beyond research, I teach Python to bachelor's
@@ -195,13 +197,13 @@
 						<ol class="timeline">
 							<li>
 								<h3>Data Scientist</h3>
-								<p class="meta"><span class="org">Endava</span><span class="when">Jun 2026 – present</span></p>
-								<p>I apply machine learning and NLP to data-driven problems. The role builds directly on my
+								<p class="meta"><span class="org">Endava</span><span class="when">Jun 2026 – Dec 2026</span></p>
+								<p>I applied machine learning and NLP to data-driven problems. The role built directly on my
 									research and on the software-engineering background from my fintech projects.</p>
-								<p>I build ML models on card-payment data, such as fraud and risk scoring and
-									authorization-rate optimization. I explore, clean and analyse transaction data in Python
-									and SQL, engineer features and present findings to clients, and I build LLM-based
-									solutions and deploy AI agents on Google Cloud (Gemini Enterprise).</p>
+								<p>I built ML models on card-payment data, such as fraud and risk scoring and
+									authorization-rate optimization. I explored, cleaned and analysed transaction data in Python
+									and SQL, engineered features and presented findings to clients, and I built LLM-based
+									solutions and deployed AI agents on Google Cloud (Gemini Enterprise).</p>
 							</li>
 							<li>
 								<h3>Software Engineer</h3>
@@ -221,8 +223,8 @@
 									through lab exercises, projects and tests, and helping them build practical programming
 									skills.</p>
 								<p>I design the lab exercises, homework and tests, I've received 12 positive student
-									reviews for making programming concepts easy to understand, and I co-coordinate 2
-									bachelor's and 2 master's students on their thesis projects. I also built
+									reviews for making programming concepts easy to understand, and I co-coordinate 1
+									bachelor's and 8 master's students on their thesis projects. I also built
 									<a href="https://github.com/medz23/scholar-rank" target="_blank" rel="noopener">Scholar Rank</a>,
 									the auto-grading platform we use for live lab exams.</p>
 							</li>
@@ -258,11 +260,24 @@
 					</div>
 
 					<div class="tabpanel" role="tabpanel" id="panel-extra" aria-labelledby="tab-extra" tabindex="0">
+						<h3 class="panel-title">Research projects</h3>
+						<ol class="timeline">
+							<li>
+								<h3>DEFENCE: Data-driven Harmful Content Detection System</h3>
+								<p class="meta"><span class="org">Research team member</span><span class="when">Jul 2026 – Dec 2027</span></p>
+								<p>A Romania–France research project (ROFR2025, funded by UEFISCDI), coordinated by
+									University Politehnica of Bucharest with Prof. Ciprian-Octavian Truică as principal
+									investigator. We design AI models that detect harmful content spreading on social media.
+									More on the <a href="https://rofr-defence.upb.ro/" target="_blank" rel="noopener">project website</a>.</p>
+							</li>
+						</ol>
+
 						<h3 class="panel-title">Talks and awards</h3>
 						<ol class="timeline">
 							<li>
 								<h3>Poster, Best Romanian AI Thesis Awards</h3>
 								<p class="meta"><span class="org">Romanian AI Days</span><span class="when">Sep 2026</span></p>
+								<p><a href="https://drive.google.com/file/d/1t8MAMdd3QEuAbWTD6TbAdfq2kusvwAJW/view" target="_blank" rel="noopener">View the poster</a>.</p>
 							</li>
 							<li>
 								<h3>Oral presentation and poster, CLEF 2026</h3>
@@ -433,6 +448,18 @@
 						<p>A human-centered model that fuses meme text, a generated visual description, the image,
 							annotator demographics and physiological signals. Cross-attention grounds the description in
 							the image, and FiLM conditions the prediction on who is annotating.</p>
+					</article>
+
+					<article class="project">
+						<p class="badge badge-quiet">Paper in preparation</p>
+						<h4>PRAZ and veritea: what random splits leak</h4>
+						<p class="stack">Paired evaluation / leakage audit / veritea (Python, NumPy)</p>
+						<p>PRAZ re-evaluates what random splits leak in benchmarks for harmful and misleading online
+							content: every item is predicted under random, grouped, deduplicated and temporal splits with
+							the same model, and the regimes are compared item by item. Across ten Romanian and English
+							datasets, a temporal split takes macro-F1 on Twitter15 and Twitter16 from 0.82–0.84 to 0.28.
+							The paper comes with veritea, our pre-release Python package for leakage-aware splits, leak
+							detectors and bootstrap intervals.</p>
 					</article>
 
 					<article class="project">

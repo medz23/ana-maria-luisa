@@ -67,6 +67,8 @@
   --accent-ink: #ffffff;
   --tab-on: var(--night);
   --tab-on-ink: var(--on-night);
+  --badge: var(--accent);
+  --badge-ink: var(--accent-ink);
   --shadow-pixel: 4px 4px 0 var(--hair);
 
   --font-pixel: "VT323", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -100,6 +102,8 @@
   --accent-ink: #1d0c31;
   --tab-on: var(--accent);
   --tab-on-ink: #1d0c31;
+  --badge: var(--night);
+  --badge-ink: var(--mint);
   --shadow-pixel: 4px 4px 0 var(--night-3);
 }
 
@@ -116,6 +120,8 @@
     --accent-ink: #1d0c31;
     --tab-on: var(--accent);
     --tab-on-ink: #1d0c31;
+    --badge: var(--night);
+    --badge-ink: var(--mint);
     --shadow-pixel: 4px 4px 0 var(--night-3);
   }
 }
@@ -1015,8 +1021,8 @@ button {
   gap: 8px;
   margin-top: 12px;
   padding: 3px 10px 4px;
-  background: var(--night);
-  color: var(--mint);
+  background: var(--badge);
+  color: var(--badge-ink);
   font-family: var(--font-pixel);
   font-size: 1.25rem;
   line-height: 1.1;
