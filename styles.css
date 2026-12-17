@@ -755,16 +755,34 @@ button {
   margin-top: 1em;
 }
 
+.about > .section-title {
+  margin-bottom: 0;
+}
+
 
 @media (min-width: 900px) {
   .about {
     grid-template-columns: 360px minmax(0, 1fr);
-    gap: clamp(48px, 7vw, 96px);
+    column-gap: clamp(48px, 7vw, 96px);
+    row-gap: clamp(24px, 4vw, 40px);
     align-items: start;
+  }
+
+  /* Heading above the text on the right; the photo starts level with the text. */
+  .about > .section-title {
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .about-photo {
     width: 100%;
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .about-text {
+    grid-column: 2;
+    grid-row: 2;
   }
 }
 
